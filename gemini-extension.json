@@ -1,0 +1,11 @@
+{
+  "name": "riemannwiki-mcp",
+  "version": "1.0.0",
+  "description": "Track the 2026 Lean 4 Riemann Hypothesis proof, independent kernel checks, reactions and updates.",
+  "mcpServers": {
+    "riemannwiki": {
+      "type": "http",
+      "url": "https://riemann.wiki/mcp"
+    }
+  }
+}

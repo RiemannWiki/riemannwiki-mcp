@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "wiki.riemann/riemannwiki",
+  "title": "Riemann Wiki",
+  "description": "Track the 2026 Lean 4 Riemann Hypothesis proof, independent kernel checks, reactions and updates.",
+  "version": "1.0.0",
+  "websiteUrl": "https://riemann.wiki/about",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://riemann.wiki/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://riemann.wiki/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://riemann.wiki/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/RiemannWiki/riemannwiki-mcp",
+    "source": "github"
+  }
+}

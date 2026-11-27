@@ -1,0 +1,38 @@
+{
+  "name": "riemannwiki-mcp",
+  "version": "1.0.0",
+  "description": "Track the 2026 Lean 4 Riemann Hypothesis proof, independent kernel checks, reactions and updates.",
+  "author": {
+    "name": "Riemann Wiki",
+    "url": "https://riemann.wiki"
+  },
+  "homepage": "https://riemann.wiki/about",
+  "repository": "https://github.com/RiemannWiki/riemannwiki-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "riemann-hypothesis",
+    "lean4",
+    "formal-verification",
+    "mathematics",
+    "skills",
+    "claude-code",
+    "cursor"
+  ],
+  "skills": [
+    "./skills"
+  ],
+  "mcpServers": "./.mcp.json",
+  "category": "research",
+  "tags": [
+    "mcp",
+    "mcp-server",
+    "riemann-hypothesis",
+    "lean4",
+    "formal-verification",
+    "mathematics",
+    "skills"
+  ],
+  "logo": "https://raw.githubusercontent.com/RiemannWiki/riemannwiki-mcp/main/logo.png"
+}

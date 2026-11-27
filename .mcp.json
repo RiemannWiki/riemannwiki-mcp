@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "riemannwiki": {
+      "type": "http",
+      "url": "https://riemann.wiki/mcp"
+    }
+  }
+}
